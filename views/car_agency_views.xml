@@ -1,0 +1,50 @@
+<odoo>
+  <record id="view_car_agency_form" model="ir.ui.view">
+    <field name="name">car.agency.form</field>
+    <field name="model">car.agency</field>
+    <field name="arch" type="xml">
+      <form string="Car Agency">
+        <header>
+          <button name="action_view_car_brands"
+                  type="object"
+                  class="oe_stat_button"
+                  icon="fa-tags"
+                  string="Car Brands"/>
+        </header>
+        <sheet>
+          <group>
+            <field name="responsible_id"/>
+            <field name="car_ids">
+              <list editable="bottom">
+                <field name="registration_number"/>
+                <field name="name"/>
+                <field name="status"/>
+              </list>
+            </field>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+  <record id="view_car_agency_tree" model="ir.ui.view">
+    <field name="name">car.agency.tree</field>
+    <field name="model">car.agency</field>
+    <field name="arch" type="xml">
+      <list string="Car Agencies">
+        <field name="responsible_id"/>
+      </list>
+    </field>
+  </record>
+
+  <record id="action_car_agency" model="ir.actions.act_window">
+    <field name="name">Car Agencies</field>
+    <field name="res_model">car.agency</field>
+    <field name="view_mode">list,form</field>
+  </record>
+
+  <menuitem id="menu_car_agency_root" name="Car Agencies" parent="menu_car_brand_root" sequence="20"/>
+  <menuitem id="menu_car_agency" name="Agencies" parent="menu_car_agency_root" action="action_car_agency"/>
+</odoo>
+
+

@@ -1,0 +1,17 @@
+<odoo>
+  <record id="view_car_damage_wizard_form" model="ir.ui.view">
+    <field name="name">car.damage.wizard.form</field>
+    <field name="model">car.damage.wizard</field>
+    <field name="arch" type="xml">
+      <form string="Report Damage">
+        <group>
+          <field name="note"/>
+        </group>
+        <footer>
+          <button name="apply_damage" string="Confirm" type="object" class="btn btn-primary"/>
+          <button string="Cancel" special="cancel" class="btn btn-secondary"/>
+        </footer>
+      </form>
+    </field>
+  </record>
+</odoo>

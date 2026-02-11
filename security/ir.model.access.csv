@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+car_agency,car_agency,car_agency.model_car,,1,1,1,1
+access_agency,access.car.agency,car_agency.model_car_brand,,1,1,1,1
+access_agency2,access.car.agency,car_agency.model_car_agency,,1,1,1,1
+access_car_damage_wizard,car.damage.wizard,model_car_damage_wizard,,1,1,1,0
+access_car_reservation_user,access.car.reservation.user,model_car_reservation,,1,1,1,1

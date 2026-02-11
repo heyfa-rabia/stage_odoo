@@ -1,0 +1,13 @@
+<odoo>
+  <record id="view_car_search" model="ir.ui.view">
+    <field name="name">car.agency.car.search</field>
+    <field name="model">car.agency.car</field>
+    <field name="arch" type="xml">
+      <search>
+        <field name="registration_number" string="Registration Number"/>
+        <filter string="Available" domain="[('status','=','available')]"/>
+        <filter string="Rented" domain="[('status','=','rented')]"/>
+      </search>
+    </field>
+  </record>
+</odoo>

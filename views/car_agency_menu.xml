@@ -1,0 +1,37 @@
+<odoo>
+
+  <menuitem id="menu_car_brand_root"
+            name="Rant Car"
+            sequence="1"/>
+
+  <menuitem id="menu_car_brand"
+            name="Car Brands"
+            parent="menu_car_brand_root"
+            action="action_car_brand"
+            sequence="10"/>
+
+  <menuitem id="menu_car_agency"
+            name="Agencies"
+            parent="menu_car_brand_root"
+            action="action_car_agency"
+            sequence="20"/>
+
+  <menuitem id="menu_car"
+            name="Cars"
+            parent="menu_car_brand_root"
+            action="action_car"
+            sequence="30"/>
+
+  <menuitem id="menu_custom_contacts"
+            name="Contacts"
+            parent="menu_car_brand_root"
+            action="base.action_partner_form"
+            sequence="40"/>
+
+  <!-- Menu principal "Réservations" avec action directe -->
+  <menuitem id="menu_car_root"
+            name="Réservations"
+            parent="menu_car_brand_root"
+            action="action_car_reservation"
+            sequence="50"/>
+</odoo>
